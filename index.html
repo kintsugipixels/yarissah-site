@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yarissah — Country Songwriter &amp; Vocalist</title>
+  <meta
+    name="description"
+    content="Official home of Yarissah — original country and modern Americana songs in F Major. 100% human-written lyrics, evolving into Yarissah's own vocals, with transparent AI instrumental disclosure."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#music">Skip to music</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Yarissah Home">
+        <span class="brand-name">Yarissah</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#music">Music &amp; Lyrics</a>
+        <a href="#about">About &amp; Press</a>
+        <a href="#behind-the-sound">Behind the Sound</a>
+        <a href="#connect">Connect</a>
+        <a href="#music" class="btn btn-sm btn-primary nav-cta">Listen Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="heroVocalProfile">F Major · Country &amp; Modern Americana</p>
+          <h1 class="hero-title" id="heroHeadline">
+            Honest stories, sung in warm F Major
+          </h1>
+          <p class="hero-subcopy" id="heroSubcopy">
+            Original human-written country songs shaped by lived memory—beginning with early AI-vocalist demos and evolving into Yarissah’s own voice.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#music" class="btn btn-primary">Listen &amp; Read Lyrics</a>
+            <a href="#connect" class="btn btn-secondary">Press &amp; Collaborations</a>
+          </div>
+
+          <div class="hero-streaming" id="heroStreaming" aria-label="Streaming platforms">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="editorial-frame hero-frame">
+            <img
+              src="assets/hero.jpg?v=2"
+              alt="Open poetry notebook, fountain pen, steaming stoneware mug, and dried wildflowers on a sunlit cedar table at golden hour"
+              loading="eager"
+            />
+            <figcaption>
+              <span>Original lyrics · Warm F Major vocals</span>
+              <a href="#behind-the-sound">AI Transparency Note &rarr;</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music & Lyrics Section -->
+    <section class="section section-alt" id="music">
+      <div class="container">
+        <div class="section-header music-header">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2>Music &amp; Lyrics</h2>
+            <p class="section-lead">
+              Stream each release on your preferred platform and open the full human-written lyrics. Every song clearly notes whether it features Yarissah’s own voice or an earlier AI-vocalist demo.
+            </p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter songs by vocal type">
+            <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">
+              All Songs
+            </button>
+            <button class="filter-pill" data-filter="yarissah" role="tab" aria-selected="false">
+              Yarissah Vocals
+            </button>
+            <button class="filter-pill" data-filter="early-ai" role="tab" aria-selected="false">
+              Early AI Vocal
+            </button>
+          </div>
+        </div>
+
+        <div class="track-list" id="trackList">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Press Bio Section -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <figure class="editorial-frame about-frame">
+            <img
+              src="assets/about.jpg"
+              alt="Vintage studio condenser microphone in a sunlit cedar wood home recording corner"
+              loading="lazy"
+            />
+            <figcaption>Recording her own voice in F Major</figcaption>
+          </figure>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">About &amp; Press Bio</p>
+          <h2 id="aboutHeading">From written page to her own voice.</h2>
+          <div class="about-paragraphs" id="aboutParagraphs">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="press-card">
+            <div class="press-card-header">
+              <h3>Press &amp; Collaborator Snapshot</h3>
+              <button type="button" class="btn-link" id="copyBioBtn">Copy Short Bio</button>
+            </div>
+            <dl class="press-facts" id="pressFacts">
+              <!-- Populated by app.js -->
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Behind the Sound (AI Disclosure) -->
+    <section class="section section-disclosure" id="behind-the-sound">
+      <div class="container">
+        <div class="disclosure-shell">
+          <div class="disclosure-intro">
+            <p class="eyebrow">Behind the Sound · AI Disclosure</p>
+            <h2 id="disclosureHeading">Transparent about how every song is made.</h2>
+            <p class="section-lead" id="disclosureLead">
+              Honesty is at the heart of country music. Here is exactly what is human and what is AI-assisted across the Yarissah catalog.
+            </p>
+          </div>
+
+          <div class="pillars-grid" id="disclosurePillars">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect & Mailing List Section -->
+    <section class="section section-alt" id="connect">
+      <div class="container connect-grid">
+        <div class="connect-form-card">
+          <p class="eyebrow">Press &amp; Collaborations</p>
+          <h2>Get in touch</h2>
+          <p class="card-subcopy">
+            Send a note below or email directly.
+          </p>
+
+          <form id="contactForm" class="stack-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="contactName">Your Name</label>
+                <input id="contactName" name="name" type="text" placeholder="Jane Doe" required />
+              </div>
+              <div class="field">
+                <label for="contactEmail">Email Address</label>
+                <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contactTopic">Inquiry Type</label>
+              <select id="contactTopic" name="topic">
+                <option value="Collaboration / Co-Write">Collaboration / Co-Write</option>
+                <option value="Acoustic / Studio Session">Acoustic / Studio Session</option>
+                <option value="Press / Feature / Sync">Press / Feature / Sync</option>
+                <option value="Listener Note">Listener Note</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="contactMessage">Message</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="4"
+                placeholder="Share a little about what you have in mind..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Inquiry</button>
+              <a class="direct-email" id="directEmailLink" href="mailto:yarrisahmusic@gmail.com">
+                Or email yarrisahmusic@gmail.com
+              </a>
+            </div>
+
+            <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="connect-sidebar">
+          <div class="newsletter-card">
+            <p class="eyebrow">Release Updates</p>
+            <h3>Hear new vocal releases first.</h3>
+            <p class="card-subcopy">
+              Occasional notes when Yarissah drops a new country single or re-records an earlier song with her own vocals. No spam.
+            </p>
+
+            <form id="newsletterForm" class="newsletter-form" novalidate>
+              <label class="sr-only" for="newsletterEmail">Email address</label>
+              <input
+                id="newsletterEmail"
+                name="email"
+                type="email"
+                placeholder="your@email.com"
+                required
+              />
+              <button type="submit" class="btn btn-primary">Join List</button>
+            </form>
+            <p class="form-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="platforms-card">
+            <p class="eyebrow">Stream &amp; Follow</p>
+            <h3>Find Yarissah everywhere</h3>
+            <p class="platform-group-label">Listen</p>
+            <ul class="platform-links" id="footerPlatforms">
+              <!-- Populated by app.js -->
+            </ul>
+            <p class="platform-group-label">Socials</p>
+            <ul class="platform-links" id="footerSocials">
+              <!-- Populated by app.js -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-name">Yarissah</span>
+          <span class="brand-key">F Major</span>
+        </a>
+        <p class="footer-disclosure">
+          <strong>AI Disclosure:</strong> All lyrics are 100% human-written by Yarissah. New releases feature her own F Major vocals; instrumentals, music videos, and clearly labeled earlier vocal demos are AI-generated.
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#music">Music</a>
+          <a href="#about">About</a>
+          <a href="#behind-the-sound">AI Disclosure</a>
+          <a href="#connect">Connect</a>
+        </nav>
+        <p class="copyright">&copy; <span id="currentYear"></span> Yarissah. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lyrics Slide-Over Drawer / Modal -->
+  <div class="drawer-backdrop" id="lyricsBackdrop" hidden></div>
+  <aside
+    class="lyrics-drawer"
+    id="lyricsDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badges" id="drawerBadges"></div>
+        <h2 class="drawer-title" id="drawerTitle">Song Title</h2>
+        <p class="drawer-meta" id="drawerMeta"></p>
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close lyrics">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <p class="drawer-story" id="drawerStory"></p>
+      <div class="drawer-disclosure-pill" id="drawerProductionNote"></div>
+      <div class="lyrics-sheet" id="drawerLyrics"></div>
+    </div>
+
+    <div class="drawer-footer">
+      <span class="drawer-footer-label">Stream this song:</span>
+      <div class="drawer-links" id="drawerLinks"></div>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
