@@ -431,7 +431,72 @@ Not a man like me with kids and a wife.`
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Porcelain Beneath (Yarissah Version)" in data.js.`
+      lyrics: `[Verse 1]
+I wear a mask every day, though you wouldn’t know it’s there
+Highest of quality, been in this business everywhere
+Or maybe you can tell that my mask is homemade
+Maybe you see right through the stray threads where it’s frayed
+
+We all wear masks, if I’m honest with you now
+It’s just how often we show them off to the crowd
+Some wear the prettiest masks, painted bright with grace
+Some plaster sunflowers right across their face
+
+[Pre-Chorus]
+And it’s heavy, holding all these jagged pieces in
+When the world outside is louder than the quiet that I’m in
+So I stitch up the seams where the loose threads start to fray
+And trade the fragile truth for a face that knows how to play
+
+[Chorus]
+Painted up in colors, built to take the fall!
+A masterpiece of hiding so you never see the wall!
+Yeah, I’m porcelain beneath, a thousand tiny fractures in the dark
+And if the fabric peels away, you’re gonna see the spark
+It’s safe behind the glaze, it’s safe behind the glass
+Just another pretty fiction that was never meant to last
+
+[Verse 2]
+I’ve seen all kinds of masks over all of my years
+Softest of silks... or heavy with diamonds clear
+My favorites are the ones with all their imperfections
+Mismatched in color, peeling fabric in sections...
+
+You know they’ve worn them long, by the fray on every seam
+So I toss my millionth mask on the pile of broken dreams
+All worn out now, the color long gone
+No illusion of magic left to keep me holding on
+
+[Pre-Chorus]
+And it’s heavy, holding all these jagged pieces in
+When the world outside is louder than the quiet that I’m in
+So I untie the knot, let the old threads fall away
+And trade the fragile truth for a face that knows how to play
+
+[Chorus]
+Painted up in colors, built to take the fall!
+A masterpiece of hiding so you never see the wall!
+Yeah, I’m porcelain beneath, a thousand tiny fractures in the dark
+And if the fabric peels away, you’re gonna see the spark
+It’s safe behind the glaze, it’s safe behind the glass
+Just another pretty fiction that was never meant to last
+
+[Bridge]
+Sunflowers fading on a pile on the floor
+The illusion of magic doesn’t work anymore
+Is it armor? Is it a cage?
+I’m just the actor stepping onto the stage
+Breathe in the quiet, lock the door tight
+Porcelain doesn’t bleed in the spotlight
+
+[Verse 3]
+My skin is cracked, imperfections showing in this dark room
+I’m porcelain – something easily broken too soon
+At my feet sits a vibrant box tied up with silk ribbons
+The falling stars touch the surface, burning through the hidden
+I open the box...
+
+Finally, I put on my new mask.`
     },
     {
       id: "where-i-belong",
