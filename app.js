@@ -236,15 +236,42 @@
   // Mobile Nav Toggle
   const navToggle = $("#navToggle");
   const siteNav = $("#siteNav");
-  navToggle.addEventListener("click", () => {
+
+  function closeMobileNav() {
+    siteNav.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+  }
+
+  navToggle.addEventListener("click", (e) => {
+    e.stopPropagation();
     const isOpen = siteNav.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
   });
+
   siteNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      siteNav.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
-    });
+    link.addEventListener("click", closeMobileNav);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (
+      siteNav.classList.contains("is-open") &&
+      !siteNav.contains(e.target) &&
+      !navToggle.contains(e.target)
+    ) {
+      closeMobileNav();
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && siteNav.classList.contains("is-open")) {
+      closeMobileNav();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 820 && siteNav.classList.contains("is-open")) {
+      closeMobileNav();
+    }
   });
 
   // Contact Form
