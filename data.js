@@ -83,7 +83,41 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Where I Belong" in data.js.`
+      lyrics: `[Verse 1]
+How can this be, are you for real.
+The joy in my heart I cannot conceal.
+The moments that you spend with me.
+Confirm that we are meant to be.
+
+[Verse 2]
+God sent you on a path to love.
+I can hear the angels sing from above.
+With eyes wide open, I can see.
+That you are part of my destiny.
+
+[Chorus]
+It doesn’t matter what we do.
+I’m satisfied because of you.
+I never felt a love this strong.
+I have no doubt where I belong.
+
+[Bridge]
+You accepted my flaws and imperfections.
+You risked so much with good intentions.
+You set my heart on fire.
+When it comes to desire.
+Looking at your piercing gaze.
+The warmth rushes through me like a fire ablaze.
+
+[Chorus]
+It doesn’t matter what we do.
+I’m satisfied because of you.
+I never felt a love this strong.
+I have no doubt where I belong.
+
+[Outro]
+I never felt a love this strong.
+I have no doubt where I belong.`
     },
     {
       id: "may-your-holidays-be-golden-original-vocals",
@@ -102,7 +136,40 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "May Your Holidays Be Golden" in data.js.`
+      lyrics: `[Verse 1]
+The smell of gingerbread cookies drifts through the air.
+It’s Christmas time and it’s chilly out there.
+Let’s snuggle by the fireplace where it’s nice and warm.
+The cookies are done baking, I can hear the alarm.
+
+[Verse 2]
+The children are happy building snowmen outside.
+They even have a snow sled for some downhill rides.
+It’s Christmas eve, our tree looks beautiful and bright.
+There’s lots of presents to open at midnight.
+
+[Chorus]
+May your holidays be golden and prosperous too.
+Here’s a toast my friend, from me to you.
+The food is delicious and I’m happy you’re here.
+Merry Christmas to you and Happy New Year.
+
+[Bridge]
+I feel so blessed that family and friends are here.
+We’re all together to celebrate another year.
+The Lord has blessed our life with love.
+The blessing that truly come from above.
+I don’t need Santa to bring my surprise.
+I have it year round each time I look in your eyes.
+
+[Chorus]
+May your holidays be golden and prosperous too.
+Here’s a toast my friend, from me to you.
+The food is delicious and I’m happy you’re here.
+Happy holidays to you and Happy New Year.
+
+[Outro]
+Happy holidays to you and a Happy new year too.`
     },
     {
       id: "mend-my-broken-heart-original-vocals",
@@ -121,7 +188,57 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Mend My Broken Heart" in data.js.`
+      lyrics: `[Verse 1]
+How do I mend my broken heart.
+It’s shattered in pieces and ripped apart.
+I thought that what we had was real.
+But you left me empty with no way to heal.
+
+How did she steal your heart away.
+You said you were mine until your dying day.
+I gave you love, honesty, and trust.
+Now you’ve thrown it away because of lust.
+
+[Chorus]
+I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Verse 2]
+You told me things I needed to hear.
+But now you’re gone and nowhere near.
+You gave your heart to someone new.
+And left me alone still in love with you.
+
+[Chorus]
+Now I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Bridge]
+I still have thoughts of you in your favorite chair.
+Your spare key on the kitchen counter there.
+I keep checking the door like you might walk back in.
+But the silence just hangs where you’ve been.
+If you cared at all, you never showed me how.
+I’m picking up the pieces, starting now.
+
+[Chorus]
+Now I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Outro]
+She stole your heart away.`
     },
     {
       id: "still-in-this-skin-original-vocals",
@@ -140,7 +257,43 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Still In This Skin" in data.js.`
+      lyrics: `[Verse 1]
+I want to be a painting and always wear a smile
+I want to be a model so I can walk with style
+I want to be your thoughts to hear your silent screams
+I want to be a fantasy and be in all your dreams
+I want to be a memory that never seems to fade
+I want to be a spirit and see how souls are made
+I want to be a gift with only beautiful things
+I want to be an angel who truly earns her wings
+
+[Chorus]
+But I’m still in this skin, holding it together by a thread
+With this cracked little grin and the noise inside my head
+I don’t fit their pretty frame, I don’t shine on cue
+Still I show up as I am, rough edges and all, see-through
+
+[Bridge]
+If I can’t be polished, let me be real
+Let me be the one thing I don’t have to conceal
+No perfect pose, no halo, no clean little pose to prove
+Just this uneven heart of mine learning how to move
+
+[Chorus]
+But I’m still in this skin, holding it together by a thread
+With this cracked little grin and the noise inside my head
+I don’t fit their pretty frame, I don’t shine on cue
+Still I show up as I am, rough edges and all, see-through
+
+[Outro]
+But I am not a painting, my smile is turned upside down
+and I am not a model, I dress more like a clown
+I cannot read your thoughts, so I believe whatever you say
+I’ll never be a fantasy, I’m always pushed away
+and I am not a memory imprinted in your mind
+if I were a spirit, my soul I cannot find
+and if I were a gift, why haven’t I been open
+I could never be an angel, because my wings are broken`
     },
     {
       id: "brick-by-brick-original-vocals",
@@ -178,7 +331,37 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Love I Cannot Say" in data.js.`
+      lyrics: `[Verse 1]
+He told me that I’m gorgeous and he says that I’m amazing.
+He told me I’m his fantasy, and I’m like a dream come true.
+He promised me a friendship that would stand the test of time.
+
+[Chorus]
+Now I’ve fallen in love with a fantasy.
+A man who can never share a life with me.
+Did he ever even care at all.
+That I can never visit or even call.
+Love was the word I cannot say.
+And that is why he walked away.
+
+[Verse 2]
+He said he would never let me go and a replacement he will never find.
+I never met a man like this, it feels like heavenly bliss.
+From the first time that he hugged me, to the last time that we kissed.
+
+[Bridge]
+But why did he have to come into my life.
+When he has children and a beautiful wife.
+What kind of game is he here to play.
+When he knew every night he would go away.
+
+[Chorus]
+Now I’ve fallen in love with a fantasy.
+A man who can never share a life with me.
+Did he ever even care at all.
+That I can never visit or even call.
+Love was the word I cannot say.
+And that is why he walked away.`
     },
     {
       id: "my-heart-belongs-to-two",
@@ -197,7 +380,39 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "My Heart Belongs To Two" in data.js.`
+      lyrics: `[Verse 1]
+You are an amazing person with a heart of gold.
+With your magnetic personality.
+I felt a strong hold.
+
+[Verse 2]
+I’m sorry that I hurt you and you decided to leave.
+Now I lost you forever leaving my heart to grieve.
+
+[Chorus]
+I should have given you the right to choose.
+But you are someone I was afraid to lose.
+You lit a fire in me that has long been lost.
+Just a hug from you felt it was worth any cost.
+
+[Bridge]
+Now two women have a piece of my heart.
+My mind is scattered and I’m falling apart.
+I don’t want to lose either of you.
+I’m losing my mind, I don’t know what to do.
+One gave me children that mean the world to me.
+The other gave love and passion.
+It feels I found my destiny.
+
+[Chorus]
+I should have given you the right to choose.
+But you are someone I was afraid to lose.
+You lit a fire in me that has long been lost.
+Just a hug from you felt it was worth any cost.
+
+[Outro]
+You deserve a man who will give you his life.
+Not a man like me with kids and a wife.`
     },
     {
       id: "porcelain-beneath-yarissah-version",
@@ -235,7 +450,41 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Where I Belong" in data.js.`
+      lyrics: `[Verse 1]
+How can this be, are you for real.
+The joy in my heart I cannot conceal.
+The moments that you spend with me.
+Confirm that we are meant to be.
+
+[Verse 2]
+God sent you on a path to love.
+I can hear the angels sing from above.
+With eyes wide open, I can see.
+That you are part of my destiny.
+
+[Chorus]
+It doesn’t matter what we do.
+I’m satisfied because of you.
+I never felt a love this strong.
+I have no doubt where I belong.
+
+[Bridge]
+You accepted my flaws and imperfections.
+You risked so much with good intentions.
+You set my heart on fire.
+When it comes to desire.
+Looking at your piercing gaze.
+The warmth rushes through me like a fire ablaze.
+
+[Chorus]
+It doesn’t matter what we do.
+I’m satisfied because of you.
+I never felt a love this strong.
+I have no doubt where I belong.
+
+[Outro]
+I never felt a love this strong.
+I have no doubt where I belong.`
     },
     {
       id: "may-your-holidays-be-golden",
@@ -254,7 +503,40 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "May Your Holidays Be Golden" in data.js.`
+      lyrics: `[Verse 1]
+The smell of gingerbread cookies drifts through the air.
+It’s Christmas time and it’s chilly out there.
+Let’s snuggle by the fireplace where it’s nice and warm.
+The cookies are done baking, I can hear the alarm.
+
+[Verse 2]
+The children are happy building snowmen outside.
+They even have a snow sled for some downhill rides.
+It’s Christmas eve, our tree looks beautiful and bright.
+There’s lots of presents to open at midnight.
+
+[Chorus]
+May your holidays be golden and prosperous too.
+Here’s a toast my friend, from me to you.
+The food is delicious and I’m happy you’re here.
+Merry Christmas to you and Happy New Year.
+
+[Bridge]
+I feel so blessed that family and friends are here.
+We’re all together to celebrate another year.
+The Lord has blessed our life with love.
+The blessing that truly come from above.
+I don’t need Santa to bring my surprise.
+I have it year round each time I look in your eyes.
+
+[Chorus]
+May your holidays be golden and prosperous too.
+Here’s a toast my friend, from me to you.
+The food is delicious and I’m happy you’re here.
+Happy holidays to you and Happy New Year.
+
+[Outro]
+Happy holidays to you and a Happy new year too.`
     },
     {
       id: "mend-my-broken-heart",
@@ -273,7 +555,57 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Mend My Broken Heart" in data.js.`
+      lyrics: `[Verse 1]
+How do I mend my broken heart.
+It’s shattered in pieces and ripped apart.
+I thought that what we had was real.
+But you left me empty with no way to heal.
+
+How did she steal your heart away.
+You said you were mine until your dying day.
+I gave you love, honesty, and trust.
+Now you’ve thrown it away because of lust.
+
+[Chorus]
+I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Verse 2]
+You told me things I needed to hear.
+But now you’re gone and nowhere near.
+You gave your heart to someone new.
+And left me alone still in love with you.
+
+[Chorus]
+Now I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Bridge]
+I still have thoughts of you in your favorite chair.
+Your spare key on the kitchen counter there.
+I keep checking the door like you might walk back in.
+But the silence just hangs where you’ve been.
+If you cared at all, you never showed me how.
+I’m picking up the pieces, starting now.
+
+[Chorus]
+Now I cry each night when I lay in bed.
+With thoughts of you running through my head.
+You left me broken and all alone.
+Now I sit here waiting by my phone.
+How did I miss the warning signs.
+I didn’t even realize.
+
+[Outro]
+She stole your heart away.`
     },
     {
       id: "still-in-this-skin",
@@ -292,7 +624,43 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Still In This Skin" in data.js.`
+      lyrics: `[Verse 1]
+I want to be a painting and always wear a smile
+I want to be a model so I can walk with style
+I want to be your thoughts to hear your silent screams
+I want to be a fantasy and be in all your dreams
+I want to be a memory that never seems to fade
+I want to be a spirit and see how souls are made
+I want to be a gift with only beautiful things
+I want to be an angel who truly earns her wings
+
+[Chorus]
+But I’m still in this skin, holding it together by a thread
+With this cracked little grin and the noise inside my head
+I don’t fit their pretty frame, I don’t shine on cue
+Still I show up as I am, rough edges and all, see-through
+
+[Bridge]
+If I can’t be polished, let me be real
+Let me be the one thing I don’t have to conceal
+No perfect pose, no halo, no clean little pose to prove
+Just this uneven heart of mine learning how to move
+
+[Chorus]
+But I’m still in this skin, holding it together by a thread
+With this cracked little grin and the noise inside my head
+I don’t fit their pretty frame, I don’t shine on cue
+Still I show up as I am, rough edges and all, see-through
+
+[Outro]
+But I am not a painting, my smile is turned upside down
+and I am not a model, I dress more like a clown
+I cannot read your thoughts, so I believe whatever you say
+I’ll never be a fantasy, I’m always pushed away
+and I am not a memory imprinted in your mind
+if I were a spirit, my soul I cannot find
+and if I were a gift, why haven’t I been open
+I could never be an angel, because my wings are broken`
     },
     {
       id: "brick-by-brick",
@@ -330,7 +698,37 @@ window.YARISSAH_DATA = {
         youtube: "https://www.youtube.com/@Yarissah",
         apple: "https://music.apple.com/us/artist/yarissah/6837405742"
       },
-      lyrics: `Lyrics coming soon — add Yarissah’s original lyrics for "Love I Cannot Say" in data.js.`
+      lyrics: `[Verse 1]
+He told me that I’m gorgeous and he says that I’m amazing.
+He told me I’m his fantasy, and I’m like a dream come true.
+He promised me a friendship that would stand the test of time.
+
+[Chorus]
+Now I’ve fallen in love with a fantasy.
+A man who can never share a life with me.
+Did he ever even care at all.
+That I can never visit or even call.
+Love was the word I cannot say.
+And that is why he walked away.
+
+[Verse 2]
+He said he would never let me go and a replacement he will never find.
+I never met a man like this, it feels like heavenly bliss.
+From the first time that he hugged me, to the last time that we kissed.
+
+[Bridge]
+But why did he have to come into my life.
+When he has children and a beautiful wife.
+What kind of game is he here to play.
+When he knew every night he would go away.
+
+[Chorus]
+Now I’ve fallen in love with a fantasy.
+A man who can never share a life with me.
+Did he ever even care at all.
+That I can never visit or even call.
+Love was the word I cannot say.
+And that is why he walked away.`
     }
   ],
 
