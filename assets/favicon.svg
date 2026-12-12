@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yarissah">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="18%" r="75%">
+      <stop offset="0%" stop-color="#d88b37" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2a1c14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#2a1c14" />
+  <rect width="64" height="64" rx="15" fill="url(#glow)" />
+  <rect
+    x="2.5"
+    y="2.5"
+    width="59"
+    height="59"
+    rx="12.5"
+    fill="none"
+    stroke="#c67a29"
+    stroke-opacity="0.55"
+    stroke-width="1.5"
+  />
+  <text
+    x="31"
+    y="45"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="500"
+    font-size="40"
+    fill="#faf5ec"
+  >Y</text>
+  <circle cx="48" cy="17" r="2.4" fill="#e6ab61" />
+</svg>
